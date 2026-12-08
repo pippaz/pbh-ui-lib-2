@@ -1,0 +1,1 @@
+export { PBH_WEB_UI_LIB_VERSION } from './version';

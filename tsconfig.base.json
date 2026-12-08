@@ -1,0 +1,45 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "rootDir": ".",
+    "sourceMap": true,
+    "declaration": false,
+    "moduleResolution": "bundler",
+    "emitDecoratorMetadata": false,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "target": "es2022",
+    "module": "esnext",
+    "lib": [
+      "es2022",
+      "dom"
+    ],
+    "skipLibCheck": true,
+    "skipDefaultLibCheck": true,
+    "strict": true,
+    "paths": {
+      "@pbh/web-ui-lib": [
+        "./libs/web-ui-lib/src/index.ts"
+      ],
+      "@pbh/web-ui-lib/core": [
+        "./libs/web-ui-lib/core/src/index.ts"
+      ],
+      "@pbh/web-ui-lib/ui/theme": [
+        "./libs/web-ui-lib/ui/theme/src/index.ts"
+      ],
+      "@pbh/web-ui-lib/ui/components": [
+        "./libs/web-ui-lib/ui/components/src/index.ts"
+      ],
+      "@pbh/web-ui-lib/ui/forms": [
+        "./libs/web-ui-lib/ui/forms/src/index.ts"
+      ],
+      "@pbh/web-ui-lib/testing": [
+        "./libs/web-ui-lib/testing/src/index.ts"
+      ]
+    }
+  },
+  "exclude": [
+    "node_modules",
+    "tmp"
+  ]
+}

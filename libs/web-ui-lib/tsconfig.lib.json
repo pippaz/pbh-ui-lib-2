@@ -1,0 +1,32 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "../../dist/out-tsc",
+    "declaration": true,
+    "declarationMap": true,
+    "inlineSources": true,
+    "types": []
+  },
+  "include": [
+    "src/**/*.ts",
+    "core/src/**/*.ts",
+    "ui/theme/src/**/*.ts",
+    "ui/components/src/**/*.ts",
+    "ui/forms/src/**/*.ts",
+    "testing/src/**/*.ts"
+  ],
+  "exclude": [
+    "src/**/*.spec.ts",
+    "src/**/*.test.ts",
+    "core/src/**/*.spec.ts",
+    "core/src/**/*.test.ts",
+    "ui/theme/src/**/*.spec.ts",
+    "ui/theme/src/**/*.test.ts",
+    "ui/components/src/**/*.spec.ts",
+    "ui/components/src/**/*.test.ts",
+    "ui/forms/src/**/*.spec.ts",
+    "ui/forms/src/**/*.test.ts",
+    "testing/src/**/*.spec.ts",
+    "testing/src/**/*.test.ts"
+  ]
+}
